@@ -6,7 +6,7 @@ def binary_search(list, item):
 	high = len(list)-1
 	steps=0	
 	while low <= high:
-		mid = int((low + high) / 2) #find the middle position on the list
+		mid = (low + high) // 2 #find the middle position on the list
 		guess = list[mid]
 		steps += 1
 		
